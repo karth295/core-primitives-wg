@@ -2,7 +2,8 @@
 
 - **Contributors**: Karthik Palaniappan ([@karth295](https://github.com/karth295)), Ola Hungerford
   ([@olaservo](https://github.com/olaservo)), Kyle Rubenok
-  ([@krubenok](https://github.com/krubenok))
+  ([@krubenok](https://github.com/krubenok)), Patricio Del Boca
+  ([@pdelboca](https://github.com/pdelboca))
 - **Status**: Draft
 
 ## tl;dr
@@ -27,8 +28,8 @@ allowing knowledge producers to credit their sources of information and providin
 knowledge consumers to verify claims and learn more. @pdelboca (Open Knowledge Foundation) and
 @metasj (Wikipedian) highlight in their
 [comments](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3094#issuecomment-5522484672)
-on SEP-3094 that citations additionally serve as a source of visibility for knowledge producers, and
-often are a legal necessity for attribution (e.g. [Creative
+on SEP-3094 that citations function as the fuel of knowledge ecosystems: they are the primary channel through which visibility translates into grants, tenure, revenue, funding and in some cases institutional survival.
+Citations also are often a legal necessity for attribution (e.g. [Creative
 Commons](https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License)).
 Citations have been an integral part of the end-user experience of using LLM-based systems even as
 early as [2022](https://arxiv.org/pdf/2203.11147).
