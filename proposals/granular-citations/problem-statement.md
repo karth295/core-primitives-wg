@@ -46,6 +46,7 @@ Citations can include metadata beyond a link, such as:
 * Authors
 * Date created/modified
 * Publisher
+* License or other terms of use
 * Version id and/or other permanent identifiers (DOI)
 * Granular target within the work
 * Some or all of the cited content
@@ -56,7 +57,8 @@ Web-based clients often support further optional metadata to support rendering h
 
 Markdown, commonly used in AI outputs, does not have a structured way to annotate this information.
 Dumping metadata into the tool response is a common pattern used today, but wastes tokens for the
-consumer.
+consumer. The model needs enough to say which source backs a claim. The client needs the full
+metadata to render the citation and let the user verify it.
 
 Clients today have varying support for citation metadata. Copilot, for example, supports titles,
 subtitles, and thumbnail URLs, but does not support granular targeting
@@ -72,8 +74,20 @@ Citations should be able to point to a granular target within the resource. For 
 * Bounding boxes within a PDF or image, commonly used for scanned documents (see [PDF
   fragments](https://www.rfc-editor.org/info/rfc8118/))
 * Cell ranges within an Excel spreadsheet
+* Values within a tool result's structured content, which has no text to attach a marker to
 
 ## Open questions
+
+- How does a client declare that it will show citations, and what should a server do for a client
+  that will not, when the source's license requires credit?
+- Where in a tool result does citation metadata go, given the tool result shape work in
+  [#2](https://github.com/modelcontextprotocol/core-primitives-wg/pull/2) and
+  [#3](https://github.com/modelcontextprotocol/core-primitives-wg/pull/3)? Should the model see
+  it?
+- When a model combines several tool results, each may label its sources `[1]`. Who relabels the
+  markers, and how are the model's citations mapped back to their metadata?
+- How does a model get citation metadata that the client keeps out of its context, when it needs it
+  to answer?
 
 ## Prior discussion and related work
 
